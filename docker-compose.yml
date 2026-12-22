@@ -1,0 +1,17 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      CASEDESK_DB_PATH: /data/casedesk.db
+      # Defina no seu .env local; nunca commite segredo real.
+      CASEDESK_WEBHOOK_SECRET: "${CASEDESK_WEBHOOK_SECRET:-}"
+      CASEDESK_LLM_PROVIDER: "disabled"
+    volumes:
+      - casedesk-data:/data
+
+volumes:
+  casedesk-data:

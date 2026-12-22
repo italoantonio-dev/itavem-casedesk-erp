@@ -1,0 +1,8 @@
+[project]
+name = "itavem-casedesk-erp"
+version = "0.1.0"
+description = "Investigação de casos para suporte ERP — scaffold com dados sintéticos"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,152 @@
+[
+  {
+    "category": "fiscal",
+    "id": "SYN-001",
+    "text": "não emite nota, dá rejeição na hora de faturar"
+  },
+  {
+    "category": "fiscal",
+    "id": "SYN-002",
+    "text": "a NF-e voltou com erro da SEFAZ e não consigo cancelar a nota"
+  },
+  {
+    "category": "fiscal",
+    "id": "SYN-003",
+    "text": "o DANFE saiu com ICMS errado para esse cliente"
+  },
+  {
+    "category": "fiscal",
+    "id": "SYN-004",
+    "text": "preciso inutilizar numeração de nota fiscal que pulou"
+  },
+  {
+    "category": "fiscal",
+    "id": "SYN-005",
+    "text": "o CFOP da operação está tributando errado na emissão"
+  },
+  {
+    "category": "fiscal",
+    "id": "SYN-006",
+    "text": "o CT-e foi rejeitado e o caminhão está parado esperando"
+  },
+  {
+    "category": "financeiro",
+    "id": "SYN-007",
+    "text": "o boleto saiu com vencimento errado para o cliente"
+  },
+  {
+    "category": "financeiro",
+    "id": "SYN-008",
+    "text": "não consigo fazer a baixa do título que já foi pago"
+  },
+  {
+    "category": "financeiro",
+    "id": "SYN-009",
+    "text": "a conciliação do banco não bate com o fluxo de caixa"
+  },
+  {
+    "category": "financeiro",
+    "id": "SYN-010",
+    "text": "o DDA trouxe um título que não está no contas a pagar"
+  },
+  {
+    "category": "financeiro",
+    "id": "SYN-011",
+    "text": "a remessa de cobrança voltou com erro no retorno bancário"
+  },
+  {
+    "category": "financeiro",
+    "id": "SYN-012",
+    "text": "cliente pagou mas continua aparecendo em aberto na tela"
+  },
+  {
+    "category": "estoque",
+    "id": "SYN-013",
+    "text": "o saldo do produto no estoque não bate com o físico"
+  },
+  {
+    "category": "estoque",
+    "id": "SYN-014",
+    "text": "produto sem saldo na hora de faturar, mas tem no almoxarifado"
+  },
+  {
+    "category": "estoque",
+    "id": "SYN-015",
+    "text": "o inventário fechou com diferença em vários itens"
+  },
+  {
+    "category": "estoque",
+    "id": "SYN-016",
+    "text": "o custo médio do item mudou depois da entrada de mercadoria"
+  },
+  {
+    "category": "estoque",
+    "id": "SYN-017",
+    "text": "a movimentação de estoque do lote não aparece no extrato"
+  },
+  {
+    "category": "estoque",
+    "id": "SYN-018",
+    "text": "pedido não fatura porque o item está reservado para outro cliente"
+  },
+  {
+    "category": "cadastro_acesso",
+    "id": "SYN-019",
+    "text": "usuário novo está sem acesso à tela de pedidos"
+  },
+  {
+    "category": "cadastro_acesso",
+    "id": "SYN-020",
+    "text": "dá acesso negado quando tento abrir o relatório"
+  },
+  {
+    "category": "cadastro_acesso",
+    "id": "SYN-021",
+    "text": "preciso liberar acesso para o novo funcionário do financeiro"
+  },
+  {
+    "category": "cadastro_acesso",
+    "id": "SYN-022",
+    "text": "não consigo alterar cadastro do cliente, campo bloqueado"
+  },
+  {
+    "category": "cadastro_acesso",
+    "id": "SYN-023",
+    "text": "esqueci a senha e o login não entra mais"
+  },
+  {
+    "category": "cadastro_acesso",
+    "id": "SYN-024",
+    "text": "ele consegue entrar mas o botão de aprovar não aparece para ele"
+  },
+  {
+    "category": "integracao",
+    "id": "SYN-025",
+    "text": "os pedidos do ecommerce pararam de sincronizar com o ERP"
+  },
+  {
+    "category": "integracao",
+    "id": "SYN-026",
+    "text": "a integração com o marketplace não integrou os produtos novos"
+  },
+  {
+    "category": "integracao",
+    "id": "SYN-027",
+    "text": "o webhook do sistema externo está retornando erro"
+  },
+  {
+    "category": "integracao",
+    "id": "SYN-028",
+    "text": "a importação de pedidos via API falhou hoje de manhã"
+  },
+  {
+    "category": "integracao",
+    "id": "SYN-029",
+    "text": "a fila de integração travou e nada sincroniza"
+  },
+  {
+    "category": "integracao",
+    "id": "SYN-030",
+    "text": "a exportação para o sistema externo gera arquivo vazio"
+  }
+]
