@@ -1,0 +1,13 @@
+# Adicionar ao Caddyfile existente da VPS (não substituir o arquivo).
+# Só o webhook e o health check são públicos. O resto da API
+# (casos, aprovação, métricas, docs) NÃO é exposto: acesso só
+# pela tailnet/SSH até existir autenticação de analista.
+casedesk.italoantonio.com.br {
+	@publico path /webhooks/easychat /health
+	handle @publico {
+		reverse_proxy 127.0.0.1:18080
+	}
+	handle {
+		respond "não encontrado" 404
+	}
+}

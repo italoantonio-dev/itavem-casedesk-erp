@@ -1,0 +1,21 @@
+# Produção/teste real na VPS pessoal.
+# A API escuta só em 127.0.0.1: quem expõe é o Caddy, e só o webhook.
+services:
+  api:
+    build:
+      context: ..
+      dockerfile: apps/api/Dockerfile
+    container_name: itavem-casedesk-api
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:18080:8000"
+    environment:
+      CASEDESK_DB_PATH: /data/casedesk.db
+      CASEDESK_WEBHOOK_SECRET: "${CASEDESK_WEBHOOK_SECRET:?defina o segredo no .env da VPS}"
+      CASEDESK_LLM_PROVIDER: "disabled"
+    volumes:
+      - casedesk-data:/data
+    mem_limit: 512m
+
+volumes:
+  casedesk-data:
